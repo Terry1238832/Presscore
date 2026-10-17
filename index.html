@@ -1,11 +1,11 @@
 <!DOCTYPE html>
 <html lang="zh-Hans">
-<!-- Presscore 1.2 -->
+<!-- Presscore 1.3 -->
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Presscore — 菜单栏里的键鼠统计</title>
-<meta name="description" content="Presscore 住在 macOS 菜单栏里，统计按键、点击、开机时长和前台应用。1.2 关到菜单栏后卸掉界面，计数和屏幕特效继续。在线默认关闭。">
+<meta name="description" content="Presscore 住在 macOS 菜单栏里，统计按键、点击、开机时长和前台应用。1.3 可以按一下键，把正在播放的声音放出一小段。在线默认关闭。">
 <meta property="og:title" content="Presscore">
 <meta property="og:description" content="看见每一次敲击。屏幕特效和输入特效可以各开一个。在线默认关闭。">
 <meta property="og:url" content="https://terry1238832.github.io/Presscore/">
@@ -389,7 +389,7 @@ footer { text-align: center; color: var(--faint); padding: 10px 16px 40px; font-
     <span class="en">Presscore lives in the macOS menu bar and counts keystrokes, clicks, screen time, and time in each app. Online is off unless you turn it on, and while it is off nothing goes online. Close the window and the interface unloads, while counting and the on-screen effects keep going. Opening it again loads the interface back.</span>
   </p>
   <div class="row">
-    <a class="cta solid" href="https://github.com/Terry1238832/Presscore/releases/download/v1.2.0/Presscore-1.2.0.dmg"><span class="zh">下载 macOS 版 1.2.0</span><span class="en">Download 1.2.0 for Mac</span></a>
+    <a class="cta solid" href="https://github.com/Terry1238832/Presscore/releases/download/v1.3.0/Presscore-1.3.0.dmg"><span class="zh">下载 macOS 版 1.3.0</span><span class="en">Download 1.3.0 for Mac</span></a>
     <a class="cta" href="#effects"><span class="zh">看看特效</span><span class="en">See the effects</span></a>
   </div>
   <p class="lede" style="font-size:14px;margin-top:14px">
@@ -408,12 +408,13 @@ footer { text-align: center; color: var(--faint); padding: 10px 16px 40px; font-
 </header>
 
 <section class="block" id="effects">
-  <h2><span class="zh">1.1，打下去屏幕会回应</span><span class="en">1.1 answers every key</span></h2>
-  <p class="sub"><span class="zh">侧边栏打开「特效」。三块大卡片各自循环演示，关掉也能先看懂它在干什么。点进去再开启和调整。屏幕特效一次只能开一个，输入特效也可以同时开着。默认都是关的。</span><span class="en">Open Effects in the sidebar. Three large cards keep demonstrating themselves, even while they are off. Open one to turn it on and adjust it. Only one screen effect runs at a time, and a typing effect can be on as well. All of them start off.</span></p>
+  <h2><span class="zh">1.3，按一下键，放出一小段声音</span><span class="en">1.3 lets one key release a moment of sound</span></h2>
+  <p class="sub"><span class="zh">侧边栏打开「特效」。卡片各自循环演示，关掉也能先看懂它在干什么。屏幕特效一次只能开一个，输入特效一次也只能开一个，两者可以各开一个。设置里可以给整组特效设一个开关快捷键。默认都是关的。</span><span class="en">Open Effects in the sidebar. The cards keep demonstrating themselves, even while they are off. Only one screen effect and one input effect run at a time, and those two can be on together. Settings can give the whole set one on/off shortcut. All of them start off.</span></p>
   <div class="grid">
     <article class="card"><div class="ico" style="background:linear-gradient(135deg,#ffb020,#ff4d6a)">✦</div><h3><span class="zh">按键炫光</span><span class="en">Key glare</span></h3><p><span class="zh">按下键盘，屏幕上和这个键对应的位置会闪一下。颜色可以是纯色、渐变、随机或彩虹，透明度可以单独调。</span><span class="en">A key flashes on the screen where that key sits. Pick a solid color, a gradient, a random color, or a rainbow, and set its opacity.</span></p></article>
     <article class="card"><div class="ico" style="background:linear-gradient(135deg,#7d5cf5,#3d7cf7)">▭</div><h3><span class="zh">边缘光效</span><span class="en">Edge light</span></h3><p><span class="zh">光只出现在屏幕边上。可以选上、下、左、右，或从最近的一边出来。形状是炫光或胶囊。胶囊能变长，挨在一起会合成一条渐变。</span><span class="en">Light stays on the screen edge: top, bottom, left, right, or whichever side is nearest. Glow or capsule. Capsules can lengthen and join into one gradient.</span></p></article>
     <article class="card"><div class="ico" style="background:linear-gradient(135deg,#1ab8c6,#2fbd6b)">字</div><h3><span class="zh">输入特效</span><span class="en">Typing effects</span></h3><p><span class="zh">字在光标旁边弹出来，空格和回车更明显。连击可以跟在文字后面。还能配上打字声，从机械、共鸣到热度，音量可以调。</span><span class="en">Letters pop beside the cursor. Space and return are stronger. A combo can follow the text. Add a key sound, from mechanical and resonant to heat, and set the volume.</span></p></article>
+    <article class="card"><div class="ico" style="background:linear-gradient(135deg,#f25c54,#ffb020)">♪</div><h3><span class="zh">按键放音</span><span class="en">Key playback</span></h3><p><span class="zh">按一下键，正在播放的音乐或视频放出一小段，然后继续暂停。默认 0.1 秒，可以改。和光标弹字不能同时开。</span><span class="en">One key lets the music or video that is already playing run for a moment, then pauses it again. The default is 0.1 seconds, and you can change it. It cannot be on together with the cursor letters.</span></p></article>
   </div>
   <figure class="realshot">
     <img src="shots/effects.jpg" width="1600" height="642" alt="特效页，三块演示卡片：按键炫光、边缘光效、输入特效">
@@ -509,7 +510,7 @@ footer { text-align: center; color: var(--faint); padding: 10px 16px 40px; font-
 </section>
 
 <footer>
-  Presscore 1.2.0 · <span class="zh">在线默认关闭。关掉时，什么都不上传。</span><span class="en">Online starts off. While it is off, nothing is uploaded.</span>
+  Presscore 1.3.0 · <span class="zh">在线默认关闭。关掉时，什么都不上传。</span><span class="en">Online starts off. While it is off, nothing is uploaded.</span>
 </footer>
 <script>
 const root = document.documentElement;
