@@ -389,12 +389,12 @@ footer { text-align: center; color: var(--faint); padding: 10px 16px 40px; font-
     <span class="en">Presscore lives in the macOS menu bar and counts keystrokes, clicks, screen time, and time in each app. Online is off unless you turn it on, and while it is off nothing goes online. Close the window and the interface unloads, while counting and the on-screen effects keep going. Opening it again loads the interface back.</span>
   </p>
   <div class="row">
-    <a class="cta solid" href="https://github.com/Terry1238832/Presscore/releases/download/v1.3.0/Presscore-1.3.0.dmg"><span class="zh">下载 macOS 版 1.3.0</span><span class="en">Download 1.3.0 for Mac</span></a>
+    <a class="cta solid" href="https://github.com/Terry1238832/Presscore/releases/download/v1.4.0/Presscore-1.4.0.dmg"><span class="zh">下载 macOS 版 1.4.0</span><span class="en">Download 1.4.0 for Mac</span></a>
     <a class="cta" href="#effects"><span class="zh">看看特效</span><span class="en">See the effects</span></a>
   </div>
   <p class="lede" style="font-size:14px;margin-top:14px">
-    <span class="zh">需要 macOS 14 或更新。安装包未公证：第一次打开时按住 Control 点图标，选择「打开」。</span>
-    <span class="en">Requires macOS 14 or later. The build is not notarized: the first time, Control-click the icon and choose Open.</span>
+    <span class="zh">适用于 Apple 芯片 Mac，需 macOS 14 或更新版本。已用 Developer ID 签名，尚未公证，首次打开可能被系统拦截。</span>
+    <span class="en">Requires Apple silicon and macOS 14 or later. Signed with Developer ID. This build is unnotarized and macOS may block the first launch.</span>
   </p>
   <div class="stage" aria-hidden="true">
     <div class="ring" style="width:520px;height:140px"></div>
@@ -426,13 +426,13 @@ footer { text-align: center; color: var(--faint); padding: 10px 16px 40px; font-
   <h2><span class="zh">一天，摊开来看</span><span class="en">A day, laid out</span></h2>
   <p class="sub"><span class="zh">热力图、回放、点击占比、两周时长、应用排行。界面是液态玻璃，动画故意做得很明显。</span><span class="en">A heatmap, playback, click share, two weeks of time, and an app ranking. Liquid glass, with motion turned up.</span></p>
   <div class="grid">
-    <article class="card"><div class="ico" style="background:linear-gradient(135deg,#ff8a3d,#ff4d5a)">⌨</div><h3><span class="zh">3D 键盘</span><span class="en">3D keyboard</span></h3><p><span class="zh">按得越多越红。可以转着看，也能铺满窗口，按天回放。</span><span class="en">Keys glow with use. Orbit it, fill the window, or play a day back.</span></p></article>
+    <article class="card"><div class="ico" style="background:linear-gradient(135deg,#ff8a3d,#ff4d5a)">⌨</div><h3><span class="zh">3D 键盘</span><span class="en">3D keyboard</span></h3><p><span class="zh">转动键盘查看按键热度。点「播放」，看键帽随使用频率起伏、向外飞散，再逐排归位。</span><span class="en">Rotate the keyboard to explore your heatmap. Press Play to see the keys rise with use, burst apart and settle back into place.</span></p></article>
     <article class="card"><div class="ico" style="background:linear-gradient(135deg,#1ab8c6,#3d7cf7)">◎</div><h3><span class="zh">鼠标</span><span class="en">Clicks</span></h3><p><span class="zh">左键、右键、中键分开计数，看占比和最近的点击。</span><span class="en">Left, right, and middle clicks, with share and recent history.</span></p></article>
     <article class="card"><div class="ico" style="background:linear-gradient(135deg,#7d5cf5,#f2669e)">▦</div><h3><span class="zh">时长与应用</span><span class="en">Time and apps</span></h3><p><span class="zh">未休眠的开机时间，和每个前台应用各待了多久。</span><span class="en">Awake screen time, and how long each app stayed in front.</span></p></article>
   </div>
   <figure class="realshot">
-    <img src="shots/keyboard.jpg" width="1600" height="941" alt="3D 键盘热力图，按得越多颜色越深">
-    <figcaption><span class="zh">键盘页。按得越多越暖，可以转着看，也能按天回放。</span><span class="en">The keyboard page. Keys warm up with use. Orbit it, or play a day back.</span></figcaption>
+    <img src="shots/keyboard-prism.jpg" width="1600" height="900" alt="3D 键盘演示，键帽飞散，露出弹簧与电路板">
+    <figcaption><span class="zh">键盘演示中的飞散瞬间。画面使用示例数据。</span><span class="en">Keycaps mid-flight in the 3D keyboard demo, shown with sample data.</span></figcaption>
   </figure>
   <div class="pair">
     <figure>
@@ -510,7 +510,7 @@ footer { text-align: center; color: var(--faint); padding: 10px 16px 40px; font-
 </section>
 
 <footer>
-  Presscore 1.3.0 · <span class="zh">在线默认关闭。关掉时，什么都不上传。</span><span class="en">Online starts off. While it is off, nothing is uploaded.</span>
+  Presscore 1.4.0 · <span class="zh">在线默认关闭。关掉时，什么都不上传。</span><span class="en">Online starts off. While it is off, nothing is uploaded.</span>
 </footer>
 <script>
 const root = document.documentElement;
